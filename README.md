@@ -103,7 +103,7 @@ Red titles = ❌ incorrect predictions
 
 ## 👨‍💻 Author
 
-Developed by **Ismoil**  
-GitHub: [@ismoil201](https://github.com/ismoil201)
+Developed by **asadbek**  
+GitHub: [@asadbek4967](https://github.com/ismoil201)
 # Transfer_Learing_ML
 # Transfer-Learning
